@@ -2,6 +2,13 @@
   "schema": 1,
   "id": "english-vocabulary",
   "title": "English Vocabulary",
-  "nodes": [],
-  "edges": []
+  "nodes": [
+    {"id": "word", "title": "Word", "note": "A unit of language or an idea."},
+    {"id": "meaning", "title": "Meaning", "note": "What a word or concept communicates."},
+    {"id": "context", "title": "Context", "note": "The setting that shapes interpretation."}
+  ],
+  "edges": [
+    {"source": "word", "target": "meaning", "label": "expresses", "directed": true},
+    {"source": "meaning", "target": "context", "label": "depends on", "directed": true}
+  ]
 }
