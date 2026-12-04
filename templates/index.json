@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "templates": [
+    {
+      "id": "english-vocabulary",
+      "title": "English Vocabulary",
+      "description": "A starter field for words, meanings and topics.",
+      "file": "english-vocabulary.json"
+    }
+  ]
+}
